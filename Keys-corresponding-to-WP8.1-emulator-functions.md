@@ -12,3 +12,4 @@ The emulator function is on the left and the associated key is on the right.
 - Volume Down button: F10
 - Voice recognition via Cortana/Bing Search app: hold down F11
 - Lock button: F12
+- Take a screenshot: press F9 and F12 at the same time
