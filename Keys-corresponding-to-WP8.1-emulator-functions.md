@@ -2,6 +2,7 @@ These keys were discovered simply by pressing them on the keyboard. I'm using a 
 The emulator function is on the left and the associated key is on the right.
 
 - Back button: Escape key
+  - Alternatively, you can also use F1 (both just going back and for going into multitasking) and F2 (only going back, no multitasking)
 - Start button: Windows/Meta key
 - Search button: F3
 - Camera button: F7
