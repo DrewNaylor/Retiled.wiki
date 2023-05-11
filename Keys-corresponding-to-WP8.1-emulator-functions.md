@@ -4,7 +4,7 @@ The emulator function is on the left and the associated key is on the right.
 - Back button: Escape key
   - Enter multitasking: hold down Escape
   - Alternatively, you can also use F1 (both just going back and for going into multitasking) and F2 (only going back, no multitasking)
-- Start button: Windows/Meta key
+- Start button: Windows/Meta key (this may be wrong, I need to check)
 - Search button: F3
 - Camera button: F7
   - Focus camera: hold down F6 (while in the camera app)
